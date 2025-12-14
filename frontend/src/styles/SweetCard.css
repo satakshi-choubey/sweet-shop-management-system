@@ -1,0 +1,215 @@
+.sweet-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+}
+
+.sweet-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.sweet-card.out-of-stock {
+  opacity: 0.8;
+  background: #f9f9f9;
+}
+
+.out-of-stock-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #f44336;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sweet-info h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 22px;
+  padding-right: 80px;
+}
+
+.sweet-category {
+  color: #667eea;
+  font-weight: 500;
+  margin: 5px 0;
+  text-transform: capitalize;
+}
+
+.sweet-price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #764ba2;
+  margin: 10px 0;
+}
+
+.sweet-quantity {
+  color: #666;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.sweet-quantity.zero-stock {
+  color: #f44336;
+  font-weight: 600;
+}
+
+.sweet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.btn-purchase,
+.btn-edit,
+.btn-restock,
+.btn-delete,
+.btn-save,
+.btn-cancel {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  flex: 1;
+  min-width: 100px;
+}
+
+.btn-purchase {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-purchase:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-purchase:disabled,
+.btn-purchase.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-edit {
+  background: #4CAF50;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #45a049;
+}
+
+.btn-restock {
+  background: #2196F3;
+  color: white;
+}
+
+.btn-restock:hover {
+  background: #0b7dda;
+}
+
+.btn-delete {
+  background: #f44336;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #da190b;
+}
+
+.btn-save {
+  background: #4CAF50;
+  color: white;
+}
+
+.btn-save:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.btn-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-cancel {
+  background: #999;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: #777;
+}
+
+.edit-form,
+.restock-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 5px;
+  margin-top: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.edit-form input,
+.restock-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.edit-form input:focus,
+.restock-form input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 480px) {
+  .sweet-actions {
+    flex-direction: column;
+  }
+  
+  .btn-purchase,
+  .btn-edit,
+  .btn-restock,
+  .btn-delete {
+    width: 100%;
+  }
+  
+  .sweet-info h3 {
+    padding-right: 0;
+    font-size: 20px;
+  }
+  
+  .out-of-stock-badge {
+    position: static;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+}
