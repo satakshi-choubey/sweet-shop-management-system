@@ -69,3 +69,53 @@ JavaScript (ES6)
 Axios
 
 CSS
+
+⚙️ How to Run the Project
+1️⃣ Backend Setup
+
+Create MySQL database
+
+Update credentials in:
+
+backend/src/main/resources/application.properties
+
+Start backend:
+cd backend
+mvn spring-boot:run
+
+Backend runs on:
+http://localhost:8081
+
+Frontend Setup
+cd frontend
+npm install
+npm run dev
+
+Frontend runs on:
+
+http://localhost:5173
+
+
+🔐 API Security
+
+JWT token stored in localStorage
+
+Automatically attached using Axios interceptor
+
+Unauthorized access redirects to Login page
+
+
+🙌 Learning Outcome
+
+This project helped me strengthen:
+
+Spring Security & JWT
+
+REST API design
+
+Role-based authentication
+
+React protected routing
+
+Full-stack integration
+
